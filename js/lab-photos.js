@@ -26,16 +26,16 @@ window.LAB_PHOTOS = {
   portrait: [
     { src: "img/gallery/cendri.jpg", alt: "Cendri Hutcherson" },
     { src: "img/gallery/daniel.jpg", alt: "Daniel Wilson" },
-    { src: "img/gallery/derrick.jpg", alt: "Derrick Justin at graduation", focus: "45% 22%" },
     { src: "img/gallery/haoyu.jpg", alt: "Haoyu Zhang with a cat", focus: "60% 50%" },
     { src: "img/gallery/hyuna.jpg", alt: "Hyuna Cho under cherry blossoms" },
     { src: "img/gallery/jacob.jpg", alt: "Jacob Koudys", focus: "50% 25%" },
-    { src: "img/gallery/jingkai.jpg", alt: "Jingkai Hong" },
     { src: "img/gallery/matthew.jpg", alt: "Matthew Bachman" },
     { src: "img/gallery/mostafa.jpg", alt: "Mostafa Miandari Hossein" },
-    { src: "img/gallery/hause.jpg", alt: "Hause Lin" },
     { src: "img/gallery/ian.jpg", alt: "Ian Roberts" },
     { src: "img/gallery/yang.jpg", alt: "Yi Yang Teoh" },
+    { src: "img/gallery/eddie-yuen.JPG", alt: "Eddie Yuen", focus: "42% 50%" },
+    { src: "img/gallery/sandy.jpg", alt: "Sandy Luu", focus: "50% 35%" },
+    { src: "img/gallery/jacy.jpg", alt: "Caojun (Jacy) Wang", focus: "50% 40%" },
     { src: "img/gallery/presenting.jpg", alt: "Two lab members taking a selfie at a talk", focus: "40% 85%" }
   ]
 };
