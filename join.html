@@ -13,14 +13,22 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
+  <header class="home-header">
+    <div class="banner">
+      <div class="wrap">
+        <a class="banner-title" href="index.html">
+          <picture>
+            <source srcset="img/banner.webp" type="image/webp">
+            <img src="img/banner.jpg" width="1800" height="600" alt="Toronto Decision Neuroscience Lab home">
+          </picture>
+        </a>
+      </div>
+    </div>
+  </header>
+  <div class="home-nav-bar">
     <div class="wrap">
-      <a class="brand" href="index.html">
-        <img class="brand-mark" src="img/logo-placeholder.svg" alt="" width="40" height="40">
-        <span class="brand-name">Decision Neuroscience Lab<small>University of Toronto</small></span>
-      </a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
-      <nav class="site-nav" id="site-nav" aria-label="Main">
+      <nav class="site-nav home-nav" id="site-nav" aria-label="Main">
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="people.html">People</a></li>
@@ -31,12 +39,12 @@
         </ul>
       </nav>
     </div>
-  </header>
+  </div>
 
   <main id="main">
-    <div class="page-intro">
+    <div class="page-intro intro-tight">
       <div class="wrap">
-        <h1>Join us</h1>
+        <h1 class="visually-hidden">Join us</h1>
         <p>We are accepting applications for graduate and undergraduate students, as well as for a post-doctoral fellow. If questions about goals, emotions, self-control, and choice excite you, we'd love to hear from you!</p>
       </div>
     </div>
