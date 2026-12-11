@@ -669,3 +669,10 @@ img.avatar.photo { object-fit: cover; background: var(--paper-deep); }
 }
 /* Banner used as a link back to Home on inner pages */
 a.banner-title { display: block; }
+/* Publications: year buttons sit right under the intro line, list follows closely */
+.intro-tight .year-index { margin-top: .75rem; }
+.intro-tight + section.pubs { padding-top: .5rem; }
+.pubs .pub-year:first-child { margin-top: .75rem; }
+.pub-year h2 { margin-bottom: 0; }
+.pub-list { margin-top: .35rem; }
+.pub-year { margin-top: 1.75rem; }
