@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Toronto Decision Neuroscience Lab</title>
+  <meta name="description" content="Contact the Toronto Decision Neuroscience Lab.">
+  <link rel="icon" href="img/logo-placeholder.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img class="brand-mark" src="img/logo-placeholder.svg" alt="" width="40" height="40">
+        <span class="brand-name">Decision Neuroscience Lab<small>University of Toronto</small></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="people.html">People</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="join.html">Join us</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page-intro">
+      <div class="wrap">
+        <h1>Contact</h1>
+        <p>The lab is part of the Department of Psychology at the University of Toronto Scarborough.</p>
+      </div>
+    </div>
+
+    <section>
+      <div class="wrap">
+        <div class="contact-card">
+          <dl>
+            <dt>Email</dt>
+            <dd><a class="js-email" data-u="c.hutcherson" data-d="utoronto.ca">c.hutcherson [at] utoronto.ca</a></dd>
+            <dt>Phone</dt>
+            <dd><a href="tel:+14162877447">416-287-7447</a></dd>
+            <dt>Lab location</dt>
+            <dd>SY Building, Room 169<br>University of Toronto Scarborough<br>1265 Military Trail<br>Toronto, ON M1C 1A4<br>Canada</dd>
+            <dt>Directions</dt>
+            <dd><a href="https://www.utsc.utoronto.ca/">UTSC campus information</a></dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-cols">
+      <address>
+        Decision Neuroscience Lab<br>
+        University of Toronto Scarborough<br>
+        1265 Military Trail<br>
+        Toronto, ON M1C 1A4
+      </address>
+      <dl class="footer-contact">
+        <div><dt>Email</dt><dd><a class="js-email" data-u="c.hutcherson" data-d="utoronto.ca">c.hutcherson [at] utoronto.ca</a></dd></div>
+        <div><dt>Phone</dt><dd><a href="tel:+14162877447">416-287-7447</a></dd></div>
+        <div><dt>Lab</dt><dd>SY Building, Rm. 169</dd></div>
+      </dl>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.querySelector('.nav-toggle');
+      var nav = document.getElementById('site-nav');
+      btn.addEventListener('click', function () {
+        var open = nav.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        btn.textContent = open ? 'Close' : 'Menu';
+      });
+    })();
+  </script>
+  <script>
+    // Assemble the email address in the browser so it never appears whole in the page source.
+    document.querySelectorAll('.js-email').forEach(function (el) {
+      var addr = el.dataset.u + '@' + el.dataset.d;
+      el.setAttribute('href', 'mailto:' + addr);
+      if (!el.hasAttribute('data-keep-text')) el.textContent = addr;
+    });
+  </script>
+</body>
+</html>

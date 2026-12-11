@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" role="img" aria-label="Lab logo placeholder">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#783C4E"/>
+      <stop offset="1" stop-color="#706695"/>
+    </linearGradient>
+  </defs>
+  <rect width="40" height="40" rx="12" fill="url(#g)"/>
+  <rect x="9" y="18" width="5" height="13" rx="2.5" fill="#F8956F"/>
+  <rect x="17.5" y="10" width="5" height="21" rx="2.5" fill="#DFB15B"/>
+  <rect x="26" y="15" width="5" height="16" rx="2.5" fill="#ECE9F4"/>
+</svg>

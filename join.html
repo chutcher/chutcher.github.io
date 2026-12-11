@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Join us | Toronto Decision Neuroscience Lab</title>
+  <meta name="description" content="How to join the Toronto Decision Neuroscience Lab as a student or postdoc.">
+  <link rel="icon" href="img/logo-placeholder.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img class="brand-mark" src="img/logo-placeholder.svg" alt="" width="40" height="40">
+        <span class="brand-name">Decision Neuroscience Lab<small>University of Toronto</small></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="people.html">People</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="join.html" aria-current="page">Join us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page-intro">
+      <div class="wrap">
+        <h1>Join us</h1>
+        <p>We are accepting applications for graduate and undergraduate students, as well as for a post-doctoral fellow. If questions about goals, emotions, self-control, and choice excite you, we'd love to hear from you!</p>
+      </div>
+    </div>
+
+    <section>
+      <div class="wrap columns">
+        <div style="--c:var(--plum)">
+          <h3>Graduate students</h3>
+          <p>Dr. Hutcherson supervises graduate students through the University of Toronto's Department of Psychology. Apply through the department's graduate program, and email Dr. Hutcherson before the deadline to introduce yourself and your research interests.</p>
+          <p>Visit the Department of Psychology's <a href="https://www.psych.utoronto.ca/graduate">website</a> for more information on requirements and deadlines.</p>
+        </div>
+        <div style="--c:var(--terracotta)">
+          <h3>Undergraduate students</h3>
+          <p>A central goal of the lab is to provide undergraduate opportunities for learning and development.  Students may receive course credit in PSY/NROC90 or PSY/NROD98 if desired, or participate through volunteer positions. Research topics may include: 1) goals and choices in real-world behaviour; 2) investigation of self-control in food choice; 3) motivations underlying generosity; 4) investigation of emotional and cognitive influences on moral decision-making. Students should have taken PSYA01/PSYA02, and must have a minimum GPA of 3.0. If interested, please fill out <a href="files/DNL_ResearchApplication.docx" download>this form</a> (Word document, 80 KB), and send it to Prof. Hutcherson directly by <a class="js-email" data-u="c.hutcherson" data-d="utoronto.ca" data-keep-text>e-mail</a>, or print and leave a copy outside her office (SY169). Please also include a copy of your transcript (may be unofficial).</p>
+        </div>
+        <div style="--c:var(--lavender)">
+          <h3>Postdoctoral fellows</h3>
+          <p>We are hiring a post-doctoral fellow for a 1-year term, with the possibility for renewal pending performance and available funding. For details on the position and how to apply, <a href = "https://www.utsc.utoronto.ca/psych/sites/utsc.utoronto.ca.psych/files/docs/PSY%20Postdoctoral%20Fellow%20AD_2026.pdf">click here.&nbsp;</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <div>
+          <h2>Ready to get in touch?</h2>
+          <p>Email Cendri Hutcherson at <a class="js-email" data-u="c.hutcherson" data-d="utoronto.ca">c.hutcherson [at] utoronto.ca</a>.</p>
+        </div>
+        <a class="button js-email" data-u="c.hutcherson" data-d="utoronto.ca" data-keep-text>Email the lab</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-cols">
+      <address>
+        Decision Neuroscience Lab<br>
+        University of Toronto Scarborough<br>
+        1265 Military Trail<br>
+        Toronto, ON M1C 1A4
+      </address>
+      <dl class="footer-contact">
+        <div><dt>Email</dt><dd><a class="js-email" data-u="c.hutcherson" data-d="utoronto.ca">c.hutcherson [at] utoronto.ca</a></dd></div>
+        <div><dt>Phone</dt><dd><a href="tel:+14162877447">416-287-7447</a></dd></div>
+        <div><dt>Lab</dt><dd>SY Building, Rm. 169</dd></div>
+      </dl>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.querySelector('.nav-toggle');
+      var nav = document.getElementById('site-nav');
+      btn.addEventListener('click', function () {
+        var open = nav.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        btn.textContent = open ? 'Close' : 'Menu';
+      });
+    })();
+  </script>
+  <script>
+    // Assemble the email address in the browser so it never appears whole in the page source.
+    document.querySelectorAll('.js-email').forEach(function (el) {
+      var addr = el.dataset.u + '@' + el.dataset.d;
+      el.setAttribute('href', 'mailto:' + addr);
+      if (!el.hasAttribute('data-keep-text')) el.textContent = addr;
+    });
+  </script>
+</body>
+</html>
