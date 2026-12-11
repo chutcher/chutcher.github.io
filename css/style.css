@@ -624,3 +624,46 @@ img.avatar.photo { object-fit: cover; background: var(--paper-deep); }
 .page-intro.intro-tight { padding: 1.75rem 0 0; }
 .page-intro.intro-tight p { max-width: none; margin-bottom: 0; }
 .intro-tight + section { padding-top: 1.25rem; }
+
+/* ---------- One header height for Home, People and Projects ----------
+   The banner, the photo mosaic and the figure mosaic all share --hero-h,
+   with identical spacing above and below, so the tab bar sits in exactly
+   the same place on every page. --hero-h follows the banner's 3:1 shape. */
+:root {
+  --hero-h: calc((min(100vw, var(--wrap)) - 2 * var(--gutter)) / 3);
+  --hero-pad-top: clamp(1rem, 3vw, 2rem);
+  --hero-pad-bottom: clamp(.5rem, 1.5vw, 1rem);
+  --hero-gap: 8px;
+}
+.home-header .banner,
+.page-header .mosaic-wrap {
+  padding: var(--hero-pad-top) 0 var(--hero-pad-bottom);
+}
+.home-header .banner img {
+  width: 100%;
+  height: var(--hero-h);
+  object-fit: contain;
+}
+.photo-mosaic {
+  gap: var(--hero-gap);
+  grid-template-rows: repeat(2, calc((var(--hero-h) - var(--hero-gap)) / 2));
+}
+.photo-mosaic.figures {
+  grid-template-rows: repeat(2, calc((var(--hero-h) - 24px - var(--hero-gap)) / 2));
+}
+
+/* Phones: a single row (one wide tile, two small) at the banner's height */
+@media (max-width: 700px) {
+  :root { --hero-gap: 6px; }
+  .photo-mosaic {
+    grid-template-columns: 2fr 1fr 1fr;
+    grid-template-rows: var(--hero-h);
+  }
+  .photo-mosaic.figures { grid-template-rows: calc(var(--hero-h) - 16px); }
+  .t1 { grid-column: 1; grid-row: 1; }
+  .t2 { grid-column: 2; grid-row: 1; }
+  .t3 { grid-column: 3; grid-row: 1; }
+  .t4, .t5, .t6 { display: none; }
+  .mosaic-pause { padding: .25rem .55rem; font-size: .75rem; right: 6px; bottom: 6px; }
+  .figures .mosaic-pause { right: 12px; bottom: 12px; }
+}
