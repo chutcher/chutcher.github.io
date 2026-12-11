@@ -667,3 +667,5 @@ img.avatar.photo { object-fit: cover; background: var(--paper-deep); }
   .mosaic-pause { padding: .25rem .55rem; font-size: .75rem; right: 6px; bottom: 6px; }
   .figures .mosaic-pause { right: 12px; bottom: 12px; }
 }
+/* Banner used as a link back to Home on inner pages */
+a.banner-title { display: block; }
