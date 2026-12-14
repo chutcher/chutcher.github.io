@@ -32,7 +32,7 @@ window.LAB_PHOTOS = {
     { src: "img/gallery/matthew.jpg", alt: "Matthew Bachman" },
     { src: "img/gallery/mostafa.jpg", alt: "Mostafa Miandari Hossein" },
     { src: "img/gallery/winston.jpg", alt: "Winston Ukpong" },
-    { src: "img/gallery/yang.jpg", alt: "Yi Yang Teoh" },
+    { src: "img/gallery/layla.jpg", alt: "Layla Mondol" },
     { src: "img/gallery/eddie-yuen.JPG", alt: "Eddie Yuen", focus: "42% 50%" },
     { src: "img/gallery/sandy.jpg", alt: "Sandy Luu", focus: "50% 35%" },
     { src: "img/gallery/jacy.jpg", alt: "Caojun (Jacy) Wang", focus: "50% 40%" },
