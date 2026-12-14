@@ -676,3 +676,7 @@ a.banner-title { display: block; }
 .pub-year h2 { margin-bottom: 0; }
 .pub-list { margin-top: .35rem; }
 .pub-year { margin-top: 1.75rem; }
+
+/* Publications: keep the year buttons on one line; on narrow screens the row scrolls sideways */
+.year-index { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: thin; padding-bottom: .25rem; }
+.year-index a { flex: none; }
